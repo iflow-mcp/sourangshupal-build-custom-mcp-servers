@@ -1,5 +1,5 @@
 [project]
-name = "custompymcpserver"
+name = "iflow-mcp_sourangshupal_custompymcpserver"
 version = "0.1.0"
 description = "Building your own Custom MCP Servers"
 readme = "README.md"
@@ -8,3 +8,10 @@ dependencies = [
     "mcp[cli]>=1.6.0",
     "requests>=2.32.3",
 ]
+
+[project.scripts]
+custompymcpserver = "main:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

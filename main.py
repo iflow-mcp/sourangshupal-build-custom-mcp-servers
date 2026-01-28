@@ -2,6 +2,7 @@ from mcp.server.fastmcp import FastMCP
 import os
 import httpx
 from dotenv import load_dotenv
+import sys
 
 load_dotenv()
 
@@ -102,3 +103,9 @@ def note_summary_prompt() -> str:
         return "There are no notes yet."
 
     return f"Summarize the current notes: {content}"
+
+def main():
+    mcp.run()
+
+if __name__ == "__main__":
+    main()
